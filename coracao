@@ -1,0 +1,43 @@
+#include <stdio.h>
+#include <windows.h>
+
+int main() {
+    int i;
+
+    while (1) {
+        system("cls");
+
+        printf("\n\n");
+        printf("           *     *\n");
+        printf("         ** **\n");
+        printf("       *****\n");
+        printf("      *******\n");
+        printf("      *******\n");
+        printf("       *****\n");
+        printf("        *****\n");
+        printf("          ***\n");
+        printf("            ***\n");
+        printf("              *\n");
+
+        Sleep(500);
+
+        system("cls");
+
+        printf("\n\n");
+        printf("         *       *\n");
+        printf("      ***   ***\n");
+        printf("    *******\n");
+        printf("   *********\n");
+        printf("   *********\n");
+        printf("    *******\n");
+        printf("      *******\n");
+        printf("        *****\n");
+        printf("          ***\n");
+        printf("            ***\n");
+        printf("              *\n");
+
+        Sleep(500);
+    }
+
+    return 0;
+}
